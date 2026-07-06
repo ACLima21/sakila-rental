@@ -41,8 +41,7 @@ minimum is Java 17. Easiest path on Windows:
    You should see `openjdk version "21..."`.
 
 Alternative (if you have `winget`):
-```powershell
-winget install EclipseAdoptium.Temurin.21.JDK
+```powershell winget install EclipseAdoptium.Temurin.21.JDK
 ```
 
 ### 1.2 Install Maven
