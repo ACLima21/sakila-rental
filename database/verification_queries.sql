@@ -18,7 +18,7 @@
 -- =========================================================================
 SELECT category_id, name, last_update
 FROM category
-WHERE name = 'Science Fiction';
+WHERE name = 'Action';
 
 
 -- =========================================================================
@@ -33,7 +33,7 @@ SELECT f.film_id, f.title, f.rental_rate, c.name AS category
 FROM film f
 JOIN film_category fc ON fc.film_id = f.film_id
 JOIN category c ON c.category_id = fc.category_id
-WHERE f.title = 'Interstellar';
+WHERE f.title = 'Interstellar Echoes';
 
 
 -- =========================================================================
@@ -46,7 +46,7 @@ WHERE f.title = 'Interstellar';
 -- =========================================================================
 SELECT inventory_id, film_id, last_update
 FROM inventory
-WHERE film_id = :filmId
+WHERE film_id = 1
 ORDER BY inventory_id;
 
 
@@ -63,7 +63,7 @@ FROM rental r
 JOIN users u ON u.user_id = r.user_id
 JOIN inventory i ON i.inventory_id = r.inventory_id
 JOIN film f ON f.film_id = i.film_id
-WHERE u.username = 'user1'
+WHERE u.username = 'lima'
   AND r.return_date IS NULL;
 
 
@@ -96,7 +96,7 @@ ORDER BY r.return_date DESC;
 -- =========================================================================
 SELECT i.inventory_id, i.film_id
 FROM inventory i
-WHERE i.film_id = :filmId
+WHERE i.film_id = 1
 AND NOT EXISTS (
     SELECT 1
     FROM rental r

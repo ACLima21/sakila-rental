@@ -128,3 +128,7 @@ INSERT INTO users (username, password, active, role_id)
 SELECT 'admin', '$2b$10$Df33PT9ccFo8g4MuccLw0uW4vocvoS/IfhA.FffKt.nuvRQvVOtdi', TRUE, role_id
 FROM role WHERE name = 'ADMIN'
 ON CONFLICT (username) DO NOTHING;
+
+SELECT 'lima', '$2b$10$Df33PT9ccFo8g4MuccLw0uW4vocvoS/IfhA.FffKt.nuvRQvVOtdi', TRUE, role_id
+FROM role WHERE name = 'ADMIN'
+ON CONFLICT (username) DO NOTHING;
